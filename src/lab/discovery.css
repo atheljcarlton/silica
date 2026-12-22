@@ -1,0 +1,59 @@
+
+.qLabRoot.discoverRoot{min-width:0;gap:12px}
+.discoveryTabs,.discoverBack,.discoverOptions,.fieldModes,.crystalControls,.crystalDock,.discoverHero,.discoverFoot,.fieldSetting{display:flex;align-items:center;gap:6px}
+.discoveryTabs{flex-wrap:wrap}
+.discoveryTabs button,.discoverBack,.discoverOptions button,.fieldModes button,.crystalControls button,.crystalDock button,.deviceOptions button{padding:9px 13px;gap:7px;color:#acafc5;border-radius:9px;font-size:13px}
+.discoveryTabs button:hover,.discoverOptions button:hover,.crystalDock button:hover,.deviceOptions button:hover{background:#ffffff0c;color:white}
+.discoveryTabs button.active,.discoverOptions button.active,.crystalControls .active,.fieldModes .on,.deviceOptions .on{background:#322950;color:#d8c8ff}
+.discoveryTabs button:last-child{margin-left:auto}
+.discoverBack{align-self:flex-start}
+.discovery,.probePanel{display:flex;flex-direction:column;gap:12px;min-height:0;min-width:0}
+.discovery{flex:1;background:#12131d;border:1px solid #2e3040;border-radius:18px;padding:20px}
+.discoverHero,.discoverFoot{justify-content:space-between;flex-wrap:wrap}
+.discoverHero h2{margin:7px 0;font-size:clamp(19px,1.55vw,26px);line-height:1.15}
+.discoverHero p,.probePanel p{font-size:13px}
+.discoverHero .eyebrow{color:#ab91fc}
+.discoverOptions button,.crystalControls button,.deviceOptions button{border:1px solid #37384a}
+.discoverOptions button svg,.crystalControls svg{width:15px}
+.discoverBody{display:flex;gap:12px;flex:1;min-height:0}
+.discoverViewport{position:relative;overflow:hidden;flex:1;min-width:0;border-radius:13px;background:radial-gradient(ellipse at 48% 45%,#272641 0%,#121523 52%,#0c0e18 84%);border:1px solid #2f3141}
+.crystalGrid{position:absolute;inset:0 0 50px;display:grid;grid-template-columns:1fr}
+.crystalGrid.split{grid-template-columns:1fr 1fr}
+.split .crystalPane:first-child{border-right:1px solid #b5acff24}
+.crystalPane{position:relative;touch-action:none;cursor:grab}
+.crystalPane:active{cursor:grabbing}
+.crystalPane canvas{position:absolute;inset:0;width:100%;height:100%}
+.crystalPane canvas+canvas{pointer-events:none}
+.caption,.computing,.stateCaption{position:absolute;left:15px;top:15px;font:500 12px var(--mono);color:#a5b4d8;pointer-events:none}
+.computing,.stateCaption{top:auto;bottom:17px;color:#7cf2da}
+.stateCaption{left:auto;right:20px}
+.crystalControls{position:absolute;right:12px;top:12px}
+.crystalControls button{background:#131524e6;padding:8px}
+.crystalDock{position:absolute;bottom:12px;left:50%;transform:translateX(-50%);padding:4px;background:#1c1e2bf7;border-radius:14px;border:1px solid #393a50;box-shadow:0 6px 26px #06061450}
+.crystalDock b{font:600 13px var(--mono);color:#c4c8eb}
+.crystalDock button:nth-child(2) b{color:#ffbd67}
+.crystalDock button:nth-child(3) b{color:#fc81aa}
+.crystalDock button.on{background:#33354b;color:#fff}
+.probePanel{width:clamp(210px,22vw,290px);padding:15px;overflow:auto;scrollbar-width:thin}
+.probePanel label{display:grid;gap:7px;color:var(--sub);font-size:12px}
+.probePanel summary{cursor:pointer;color:var(--purple);font-size:13px}
+.probePanel details p{margin-top:8px}
+.spectrumList{display:grid;gap:3px}
+.spectrumList button{gap:10px;padding:6px;border-radius:7px}
+.spectrumList i{height:4px;width:100%;background:linear-gradient(90deg,#7eead4 var(--occ),#434665 var(--occ));border-radius:5px}
+.spectrumList button.active{background:#323243;color:#8cfbe6;transform:translateX(-3px)}
+.spectrumList code{width:60px;text-align:right;flex-shrink:0;font-size:11px}
+.spectrumList small{min-width:34px;font-family:var(--mono)}
+.fieldModes button{font-size:12px;padding:8px 10px}
+.discovery select,.deviceOptions select{color:#c1c3d5;font-size:12px;background:#1c1f30;padding:8px;border-radius:7px}
+.discovery input{cursor:pointer;accent-color:#a381ff}
+.fieldSetting input{width:90px}
+.discoverStat{font:500 11px var(--mono);color:var(--sub)}.discoverStat b{color:#79edd2}
+@media(max-width:1050px),(max-height:800px){.discovery{padding:12px}.discoverHero p{font-size:12px}.discoverHero h2{font-size:19px}.discoverHero .eyebrow{display:none}.discoverOptions button,.discoveryTabs button{font-size:12px;padding:7px}.discoverFoot{gap:4px}.discovery{gap:7px}}
+@media(max-height:680px),(max-width:800px){
+ .qLabPage,.qEmbeddedWrap{overflow:auto!important}.qLabPage{padding-bottom:68px}
+ .qLabRoot.discoverRoot{height:auto;min-height:610px}.discoverBody{flex-direction:column;overflow:auto}.discoverViewport{min-height:300px;flex-shrink:0}.probePanel{width:auto;min-height:220px}
+ .crystalDock button{padding:8px;font-size:11px}.fieldModes{gap:2px}.qLabRoot.embedded.discoverRoot{min-height:580px}
+ .discoveryTabs button:last-child{margin-left:0}
+}
+

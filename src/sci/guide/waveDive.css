@@ -1,0 +1,75 @@
+.wdRoot{--wd-line:#2b3145;--wd-muted:#a8b0c6;--wd-accent:#baa6ff;--wd-mint:#65ebd6;--wd-gold:#ffcc85;--wd-rose:#ff96ad;color:#edf0fc;background:#0c0f1a;font:14px/1.55 'Inter Variable',system-ui,sans-serif;max-width:1540px;margin:0 auto;padding:0 0 28px;color-scheme:dark;container-type:inline-size}
+.wdRoot *{box-sizing:border-box}
+.wdRoot button,.wdRoot select{font:500 13px/1.3 'Inter Variable',system-ui,sans-serif;color:#ced4e8;padding:7px 12px;border:1px solid #353b52;border-radius:7px;background:#171c2b;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;gap:6px;min-width:0}
+.wdRoot select{display:inline-block;padding:6px 9px}
+.wdRoot button:hover:not(:disabled),.wdRoot select:hover{background:#292642;color:#ffffff}
+.wdRoot button:focus-visible,.wdRoot select:focus-visible,.wdRoot input:focus-visible{outline:2px solid var(--wd-accent);outline-offset:2px}
+.wdRoot .wdTop{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:11px clamp(14px,2.2vw,32px);border-bottom:1px solid var(--wd-line);background:#141724}
+.wdRoot .wdGroup{display:inline-flex;align-items:center;gap:3px;flex-wrap:wrap;background:#0e111d;border:1px solid #2b3044;border-radius:8px;padding:3px}
+.wdRoot .wdGroup button{background:transparent;border-color:transparent;padding:6px 11px;font-size:13px;color:#aeb6cd}
+.wdRoot .wdGroup button.on,.wdRoot .wdGroup button[aria-pressed=true]{background:#31284d;border-color:#685499;color:#e4d6ff}
+.wdRoot h2{margin:clamp(14px,2vw,24px) clamp(14px,2.2vw,32px) 6px;font-weight:580;font-size:clamp(19px,1.8vw,26px);line-height:1.25;letter-spacing:-.035em;color:#f3f4fc}
+.wdRoot .wdIntro{margin:0 clamp(14px,2.2vw,32px) 16px;max-width:78ch;font-size:14px;line-height:1.6;color:#b6bed4}
+.wdRoot .wdApp{display:grid;grid-template-columns:minmax(0,1fr) clamp(280px,27%,368px);border-top:1px solid var(--wd-line);border-bottom:1px solid var(--wd-line);background:#0b0e18}
+.wdRoot .wdMain{min-width:0;padding:14px clamp(14px,2.2vw,28px) 18px;display:flex;flex-direction:column;gap:12px}
+.wdRoot .wdToolbar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;font-size:13px;color:var(--wd-muted)}
+.wdRoot .wdToolbar>span{display:inline-flex;align-items:center;gap:6px;font:500 13px var(--mono,'IBM Plex Mono',monospace);color:#eff2ff;background:#151929;border:1px solid #2d3349;border-radius:6px;padding:5px 10px}
+.wdRoot .wdToolbar>.wdGroup{margin-left:auto}
+.wdRoot .wdGraph{display:block;width:100%;height:auto;max-height:clamp(260px,45vh,420px);background:#0a0d17;border:1px solid #252b3f;border-radius:10px;cursor:crosshair;touch-action:none;overflow:visible;fill:#aeb6ce;user-select:none}
+.wdRoot .wdGraph text{font:12.5px var(--mono,'IBM Plex Mono',monospace);letter-spacing:-.02em}
+.wdRoot .wdTime{display:flex;align-items:center;gap:12px;padding:8px 12px;background:#131725;border:1px solid #262c40;border-radius:9px}
+.wdRoot .wdTime button{width:34px;height:34px;padding:0;border-radius:7px;background:#2b2444;border-color:#5b4a87;color:#e5d8ff;flex:none}
+.wdRoot .wdTime button:hover{background:#3c3160;color:#ffffff}
+.wdRoot .wdTime button svg{width:15px;height:15px}
+.wdRoot .wdTime input{flex:1;min-width:80px;accent-color:var(--wd-accent);cursor:pointer;margin:0}
+.wdRoot .wdTime output{font:500 12.5px var(--mono,'IBM Plex Mono',monospace);color:#d7dff4;white-space:nowrap}
+.wdRoot .wdKnobs{display:grid;grid-template-columns:repeat(auto-fit,minmax(165px,1fr));gap:12px 16px;align-items:end;padding-top:4px}
+.wdRoot .wdSlider{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#cdd3e8}
+.wdRoot .wdSlider span{display:flex;align-items:center;justify-content:space-between;gap:8px}
+.wdRoot .wdSlider output{font:500 12.5px var(--mono,'IBM Plex Mono',monospace);color:var(--wd-mint)}
+.wdRoot .wdSlider input{width:100%;display:block;accent-color:var(--wd-accent);cursor:pointer;margin:2px 0}
+.wdRoot .wdSelect{display:flex;flex-direction:column;gap:5px;font-size:13px;color:#cdd3e8}
+.wdRoot .wdSelect select{width:100%}
+.wdRoot .wdSide{min-width:0;padding:18px clamp(16px,2vw,24px);border-left:1px solid var(--wd-line);background:#151826;display:flex;flex-direction:column;gap:12px}
+.wdRoot .wdSide p{margin:2px 0 0;font-size:13px;line-height:1.58;color:#b7bfd6}
+.wdRoot .wdNumber{font:550 clamp(24px,2.2vw,32px)/1.15 var(--mono,'IBM Plex Mono',monospace);letter-spacing:-.04em;color:var(--wd-mint);padding-top:4px;border-top:1px solid var(--wd-line)}
+.wdRoot .wdNumber small{font:500 12.5px 'Inter Variable',system-ui,sans-serif;letter-spacing:0;color:var(--wd-muted);margin-left:4px}
+.wdRoot .wdReading{display:flex;align-items:baseline;justify-content:space-between;gap:10px;font-size:13px;color:var(--wd-muted);padding:4px 0;border-bottom:1px solid #23283a}
+.wdRoot .wdReading b{font:500 12.5px var(--mono,'IBM Plex Mono',monospace);color:#eef2ff;text-align:right}
+.wdRoot .wdVectors{display:flex;align-items:center;gap:12px;padding:8px 10px;background:#0f121e;border:1px solid #262b40;border-radius:9px}
+.wdRoot .wdVectors>div{display:flex;flex-direction:column;gap:6px;font-size:12.5px;font-weight:520}
+.wdRoot .wdDial{width:136px;max-width:52%;height:auto;flex:none;fill:#aeb6ce}
+.wdRoot .wdDial text{font:12px var(--mono,'IBM Plex Mono',monospace)}
+.wdRoot .wdDerive{margin-top:auto;width:100%;justify-content:space-between;padding:10px 13px;background:#232038;border-color:#4c4170;color:#dccdff}
+.wdRoot .wdDerive:hover{background:#332b52}
+.wdRoot .wdDerive svg{transition:transform .18s ease}
+.wdRoot .wdDerive[aria-expanded=true] svg{transform:rotate(180deg)}
+.wdRoot .wdMath{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px 24px;padding:18px clamp(14px,2.2vw,32px) 20px;background:#111421;border-bottom:1px solid var(--wd-line)}
+.wdRoot .wdMath h4{margin:0 0 8px;font-size:14px;font-weight:580;color:#efeafc}
+.wdRoot .wdMath code{display:block;margin:8px 0;padding:6px 9px;border-radius:6px;background:#0a0d16;border:1px solid #252b40;color:var(--wd-mint);font:12px/1.5 var(--mono,'IBM Plex Mono',monospace);white-space:normal}
+.wdRoot .wdMath p{margin:7px 0 0;font-size:13px;line-height:1.58;color:#b8c0d6}
+.wdRoot .wdChecks{grid-column:1/-1;display:flex;align-items:center;gap:10px 18px;flex-wrap:wrap;padding:10px 14px;border-radius:8px;background:#0d1320;border:1px solid #284b49;font-size:12px;color:#b4bed4}
+.wdRoot .wdChecks[data-ok=true] strong{color:var(--wd-mint)}
+.wdRoot .wdChecks[data-ok=false]{border-color:#7a384c;background:#211119}
+.wdRoot .wdChecks[data-ok=false] strong{color:var(--wd-rose)}
+.wdRoot .wdChecks b{font:500 12px var(--mono,'IBM Plex Mono',monospace);color:#eef2ff;margin-left:4px}
+.wdRoot .wdGuess{margin:16px clamp(14px,2.2vw,32px) 0;padding:14px 18px;border-radius:10px;border:1px solid #353152;background:#171828;display:flex;align-items:center;justify-content:space-between;gap:16px;flex-wrap:wrap}
+.wdRoot .wdGuess>div:first-child{flex:1;min-width:220px}
+.wdRoot .wdGuess strong{display:block;font-size:13.5px;font-weight:600;color:#dfd0ff;margin-bottom:3px}
+.wdRoot .wdGuess p{margin:0;font-size:13px;line-height:1.52;color:#b9c1d6}
+.wdRoot .wdGuess>div:last-child{display:flex;gap:8px;flex-wrap:wrap}
+.wdRoot .wdGuess button{flex-direction:column;align-items:flex-start;gap:2px;min-width:118px;padding:9px 14px;background:#1e2235;border-color:#424764;color:#edf0fc}
+.wdRoot .wdGuess button.on{background:#2d264a;border-color:#856cc7;color:#ffffff}
+.wdRoot .wdGuess button small{font:500 11.5px var(--mono,'IBM Plex Mono',monospace);color:var(--wd-mint)}
+.wdRoot .wdFine{margin:14px clamp(14px,2.2vw,32px) 0;font-size:12px;line-height:1.55;color:#8e96b0}
+@container (max-width:920px){
+  .wdRoot .wdApp{grid-template-columns:1fr}
+  .wdRoot .wdSide{border-left:none;border-top:1px solid var(--wd-line)}
+  .wdRoot .wdMath{grid-template-columns:1fr}
+}
+@container (max-width:560px){
+  .wdRoot .wdTop,.wdRoot .wdMain,.wdRoot .wdSide{padding-left:10px;padding-right:10px}
+  .wdRoot h2,.wdRoot .wdIntro,.wdRoot .wdGuess,.wdRoot .wdFine{margin-left:10px;margin-right:10px}
+  .wdRoot .wdGraph text{font-size:15px}
+  .wdRoot .wdToolbar>.wdGroup{margin-left:0}
+}

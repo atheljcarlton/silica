@@ -1,0 +1,87 @@
+.cdRoot{--cd-line:#2b3145;--cd-muted:#a8b0c6;--cd-accent:#bda5ff;--cd-mint:#68e5cf;--cd-rose:#ff96ae;--cd-gold:#ffcd80;color:#eff1fa;background:#0b0e18;font:14px/1.55 'Inter Variable',system-ui,sans-serif;max-width:1540px;margin:0 auto;min-height:100%;color-scheme:dark;container-type:inline-size}
+.cdRoot *{box-sizing:border-box}
+.cdRoot button,.cdRoot summary{font:500 13px/1.3 'Inter Variable',system-ui,sans-serif;color:#ced4e8;padding:7px 11px;border-radius:7px;cursor:pointer;min-width:0}
+.cdRoot button{display:inline-flex;align-items:center;justify-content:center;gap:6px;border:1px solid #353b52;background:#171c2b;white-space:normal}
+.cdRoot button:hover:not(:disabled){background:#292642;color:#ffffff}
+.cdRoot button:focus-visible,.cdRoot input:focus-visible,.cdRoot summary:focus-visible{outline:2px solid var(--cd-accent);outline-offset:2px}
+.cdRoot button svg{width:15px;height:15px;stroke-width:1.8;flex:none}
+.cdRoot .cdTop{display:flex;align-items:center;gap:12px;flex-wrap:wrap;padding:10px clamp(14px,2vw,24px);border-bottom:1px solid var(--cd-line);background:#151826}
+.cdRoot .cdTop .cdScope{margin-left:auto;font-size:12px;color:var(--cd-muted)}
+.cdRoot .cdGroup{display:inline-flex;align-items:center;gap:3px;flex-wrap:wrap;background:#0e111d;border:1px solid #2b3044;border-radius:8px;padding:3px}
+.cdRoot .cdGroup button{background:transparent;border-color:transparent;padding:6px 10px;font-size:12.5px;color:#aeb6cd}
+.cdRoot .cdGroup button span{font:11.5px var(--mono,'IBM Plex Mono',monospace);opacity:.72}
+.cdRoot .cdGroup button[aria-pressed=true]{background:#31284d;border-color:#685499;color:#e5d8ff}
+.cdRoot .cdGrid{display:grid;grid-template-columns:minmax(0,1.2fr) clamp(310px,34%,440px);align-items:stretch}
+.cdRoot .cdLens,.cdRoot .cdVisual{min-width:0;display:flex;flex-direction:column;background:#0b0e18;padding:14px clamp(12px,1.8vw,22px) 18px;gap:12px}
+.cdRoot .cdLensTitle{display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+.cdRoot .cdLensTitle b{font-weight:580;font-size:14px;color:#f1f3fc}
+.cdRoot .cdLensTitle>div:empty{flex:1}
+.cdRoot .cdCamera{position:relative;width:100%;height:clamp(270px,39vh,420px);border:1px solid #252b40;border-radius:10px;background:radial-gradient(circle at 50% 42%,#141a2d 0%,#090c16 78%);overflow:hidden}
+.cdRoot .cdCamera canvas{display:block;width:100%;height:100%;cursor:grab;touch-action:none}
+.cdRoot .cdLegend,.cdRoot .cdOrbit{position:absolute;pointer-events:none;font:11.5px/1.35 var(--mono,'IBM Plex Mono',monospace);color:#bfc6dc;background:#0a0d17cc;padding:4px 8px;border-radius:6px;border:1px solid #262c42}
+.cdRoot .cdLegend{left:10px;top:10px;display:flex;gap:11px;flex-wrap:wrap}
+.cdRoot .cdOrbit{right:10px;bottom:10px;font-size:11px;color:#98a1bc}
+.cdRoot .cdLensControl{padding:8px 11px;background:#121625;border:1px solid #252b40;border-radius:8px;font-size:12.5px;color:#b8c0d6}
+.cdRoot .cdChart{display:flex;flex-direction:column;gap:8px;padding:11px 13px;background:#101422;border:1px solid #242a3f;border-radius:10px}
+.cdRoot .cdCaption{display:flex;align-items:baseline;justify-content:space-between;gap:10px;flex-wrap:wrap;font-size:12.5px}
+.cdRoot .cdCaption b{font-weight:570;color:#eef1fb}
+.cdRoot .cdCaption span{font-size:12px;color:var(--cd-muted)}
+.cdRoot .cdGraphic{display:block;width:100%;height:auto;max-height:310px;overflow:visible;fill:#aeb6ce;user-select:none}
+.cdRoot .cdGraphic.short{max-height:185px}
+.cdRoot .cdGraphic text{font:12px var(--mono,'IBM Plex Mono',monospace);letter-spacing:-.02em}
+.cdRoot .cdRange{display:flex;align-items:center;gap:10px;font-size:12.5px;color:#cdd3e8;width:100%}
+.cdRoot .cdRange input{flex:1;min-width:72px;accent-color:var(--cd-accent);cursor:pointer;margin:0}
+.cdRoot .cdRange output{font:500 12.5px var(--mono,'IBM Plex Mono',monospace);color:var(--cd-mint);white-space:nowrap;text-align:right;min-width:74px}
+.cdRoot .cdPlay{display:flex;align-items:center;gap:10px;padding-top:2px}
+.cdRoot .cdPlay button{background:#2a2344;border-color:#5a4987;color:#e7dcff;padding:7px 12px;flex:none}
+.cdRoot .cdPlay button:hover{background:#3a305f;color:#ffffff}
+.cdRoot .cdTeach{min-width:0;padding:clamp(16px,1.9vw,26px);border-left:1px solid var(--cd-line);background:#151826;display:flex;flex-direction:column;gap:13px}
+.cdRoot .cdTeach h2{margin:0;font-weight:580;font-size:clamp(18px,1.55vw,23px);line-height:1.26;letter-spacing:-.035em;color:#f3f4fc}
+.cdRoot .cdTeach p{margin:0;font-size:13.5px;line-height:1.58;color:#b8c0d6}
+.cdRoot .cdEquation{padding:11px 13px;border-radius:9px;background:#0e121f;border:1px solid #2b324a;display:flex;flex-direction:column;gap:4px}
+.cdRoot .cdEquation span{font-size:12px;color:var(--cd-muted)}
+.cdRoot .cdEquation strong{font:550 15px/1.4 var(--mono,'IBM Plex Mono',monospace);color:#f2f4ff;overflow-wrap:anywhere}
+.cdRoot .cdEquation em{font-style:normal;color:var(--cd-mint)}
+.cdRoot .cdEquation i{font-style:normal;color:var(--cd-rose)}
+.cdRoot .cdRow{display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.cdRoot .cdTag{margin-left:auto;font:500 12px var(--mono,'IBM Plex Mono',monospace);color:var(--cd-gold);padding:4px 8px;border-radius:6px;background:#1e1c2b;border:1px solid #3c3754}
+.cdRoot .cdTask{padding:11px 13px;border-radius:9px;border:1px solid #363254;border-left:3px solid var(--cd-accent);background:#1a1a2d;display:flex;flex-direction:column;gap:5px}
+.cdRoot .cdTask.done{border-color:#265752;border-left-color:var(--cd-mint);background:#112326}
+.cdRoot .cdTask b{display:flex;align-items:center;gap:7px;font-size:13px;font-weight:600;color:#ece7ff}
+.cdRoot .cdTask.done b{color:var(--cd-mint)}
+.cdRoot .cdTask svg{width:15px;height:15px;flex:none}
+.cdRoot .cdTask p{font-size:12.5px;line-height:1.5;color:#bcc4da}
+.cdRoot .cdBars{display:flex;flex-direction:column;gap:4px}
+.cdRoot .cdBars button{display:grid;grid-template-columns:80px minmax(0,1fr) auto auto;align-items:center;gap:8px;width:100%;padding:5px 8px;border-radius:6px;background:#101423;border:1px solid #252b40;color:#c9d0e5;font-size:12px;text-align:left}
+.cdRoot .cdBars button:hover{background:#1b2036;border-color:#444b6d}
+.cdRoot .cdBars button.active{background:#23203d;border-color:#6d59a0;color:#ffffff}
+.cdRoot .cdBars button.focus span{color:var(--cd-gold);font-weight:600}
+.cdRoot .cdBars button div{height:7px;border-radius:4px;background:#1e2438;overflow:hidden}
+.cdRoot .cdBars button div i{display:block;height:100%;border-radius:4px;transition:width .12s ease}
+.cdRoot .cdBars button code{font:500 11.5px var(--mono,'IBM Plex Mono',monospace);color:#dce2f5;text-align:right;white-space:nowrap}
+.cdRoot .cdBars button code.pos{color:var(--cd-mint)}
+.cdRoot .cdBars button code.neg{color:var(--cd-rose)}
+.cdRoot .cdPresets{display:flex;gap:6px;flex-wrap:wrap}
+.cdRoot .cdPresets button{flex:1;padding:6px 8px;font-size:12px}
+.cdRoot .cdMetrics{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.cdRoot .cdMetrics>div{padding:8px 10px;border-radius:8px;background:#101422;border:1px solid #252b40;display:flex;flex-direction:column;gap:2px}
+.cdRoot .cdMetrics span{font-size:11px;color:var(--cd-muted)}
+.cdRoot .cdMetrics b{font:550 13px var(--mono,'IBM Plex Mono',monospace);color:#eef2ff}
+.cdRoot .cdMath{border-top:1px solid var(--cd-line);padding-top:4px}
+.cdRoot .cdMath summary{list-style:none;display:flex;align-items:center;justify-content:space-between;gap:8px;padding:9px 0;color:#d2c1ff;font-size:13px}
+.cdRoot .cdMath summary::-webkit-details-marker{display:none}
+.cdRoot .cdMath summary svg{transition:transform .18s ease}
+.cdRoot .cdMath[open] summary svg{transform:rotate(180deg)}
+.cdRoot .cdMath p{font-size:12.5px;line-height:1.58;color:#b2bad0;margin:0 0 8px}
+@container (max-width:960px){
+  .cdRoot .cdTop .cdScope{display:none}
+  .cdRoot .cdGrid{grid-template-columns:1fr}
+  .cdRoot .cdTeach{border-left:none;border-top:1px solid var(--cd-line)}
+}
+@container (max-width:580px){
+  .cdRoot .cdTop,.cdRoot .cdLens,.cdRoot .cdVisual,.cdRoot .cdTeach{padding-left:10px;padding-right:10px}
+  .cdRoot .cdGroup button span{display:none}
+  .cdRoot .cdBars button{grid-template-columns:68px minmax(0,1fr) auto;font-size:11px}
+  .cdRoot .cdBars button code:nth-of-type(2){display:none}
+  .cdRoot .cdGraphic text{font-size:14.5px}
+}

@@ -1,0 +1,12 @@
+{
+  "sourceSha256": "09a15949b62714effb11183dc17bb46ee0978a2ae1ac59fd9d7215b22f03f017",
+  "sha256": "9608f545c5488f9f41c2fc0f0e12e5b64f5c9a8952898711468580fd89cd1c97",
+  "checks": {
+    "integralError": 5.279332526697544e-12
+  },
+  "mesh": 36,
+  "units": "electrons/\u00c5\u00b3",
+  "channels": 1,
+  "basis": "gth-szv",
+  "gammaReal": true
+}

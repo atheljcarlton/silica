@@ -1,0 +1,1713 @@
+/* Transistor2Tetris — Restrained Scientific Instrument Styling */
+
+.sciShell {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  width: 100%;
+  background: #0a0d16;
+  color: #e6ebfa;
+  font-family: 'Inter Variable', Inter, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.sciTopBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 8px 14px;
+  background: #0e1220;
+  border-bottom: 1px solid #222840;
+  flex-shrink: 0;
+  flex-wrap: wrap;
+}
+
+.sciLabTabs {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+
+.sciLabTab {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 6px 11px;
+  border-radius: 8px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #9ba5c7;
+  cursor: pointer;
+  text-align: left;
+  transition: background 0.14s ease, border-color 0.14s ease, color 0.14s ease;
+}
+.sciLabTab:hover {
+  background: #151b2e;
+  color: #e6ebfa;
+}
+.sciLabTab.active {
+  background: #172138;
+  border-color: #35507c;
+  color: #f3f7ff;
+}
+.sciLabTab strong {
+  display: block;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.2;
+}
+.sciLabTab span {
+  display: block;
+  font-size: 10px;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #7985ad;
+}
+.sciLabTab.active span {
+  color: #6ce8dc;
+}
+
+.sciTopRight {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.sciDepthSwitch {
+  display: flex;
+  background: #0a0d16;
+  border: 1px solid #242b45;
+  border-radius: 7px;
+  padding: 2px;
+}
+.sciDepthSwitch button {
+  border: 0;
+  background: transparent;
+  color: #8f99ba;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 4px 9px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.sciDepthSwitch button.on {
+  background: #233052;
+  color: #eef4ff;
+}
+
+.sciHwPill {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 5px 9px;
+  border-radius: 7px;
+  border: 1px solid #25304d;
+  background: #111728;
+  font-size: 11px;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #b7c4e8;
+}
+.sciPyDot {
+  font-style: normal;
+  background: #123c35;
+  color: #5ef5d8;
+  padding: 1px 5px;
+  border-radius: 4px;
+  font-size: 10px;
+}
+
+.sciEmbedWrap {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+.sciScrollWrap {
+  overflow-y: auto;
+  padding: 14px;
+}
+
+.sciWorkspace {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 360px;
+  overflow: hidden;
+}
+
+.sciMainPane {
+  padding: 14px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.sciCard {
+  background: #101524;
+  border: 1px solid #212842;
+  border-radius: 10px;
+  padding: 12px 14px;
+}
+
+.sciPlotHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 8px;
+  flex-wrap: wrap;
+}
+.sciPlotHead strong {
+  font-size: 13px;
+  font-weight: 600;
+  color: #edf1ff;
+}
+.sciPlotHead code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #7eeadf;
+}
+.sciSubline {
+  display: block;
+  font-size: 11.5px;
+  color: #8c96b8;
+  margin-top: 2px;
+}
+
+.sciMetricPills {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sciMetricPills > div {
+  background: #0b0f1c;
+  border: 1px solid #222a45;
+  border-radius: 7px;
+  padding: 4px 9px;
+}
+.sciMetricPills span {
+  display: block;
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #7f89ab;
+}
+.sciMetricPills strong {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: #eef3ff;
+}
+
+.sciNegfGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.85fr);
+  gap: 14px;
+  align-items: start;
+}
+
+.sciLdosCanvas,
+.sciTdseCanvas,
+.sciHeatmap2d {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #232b45;
+  background: #0b0e18;
+  display: block;
+}
+.sciLdosCanvas {
+  cursor: crosshair;
+}
+
+.sciControlsCol {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sciSliders {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sciThreeSliders {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 12px;
+}
+.sciSliders label,
+.sciThreeSliders label {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  font-size: 11.5px;
+  color: #a9b3d4;
+}
+.sciSliders label span,
+.sciThreeSliders label span {
+  display: flex;
+  justify-content: space-between;
+}
+.sciSliders code,
+.sciThreeSliders code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #6feade;
+}
+.sciSliders input[type='range'],
+.sciThreeSliders input[type='range'] {
+  accent-color: #55f5de;
+}
+
+.sciToggleBar {
+  display: flex;
+  gap: 16px;
+  margin-top: 10px;
+  flex-wrap: wrap;
+}
+.sciToggleRow {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  font-size: 11.5px;
+  color: #b4bedf;
+  cursor: pointer;
+}
+
+.sciBtnRow {
+  display: flex;
+  gap: 6px;
+  flex-wrap: wrap;
+}
+.sciMiniBtn,
+.sciPrimaryBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  font-weight: 500;
+  padding: 5px 10px;
+  cursor: pointer;
+  border: 1px solid #2b3556;
+  background: #151d33;
+  color: #dbe4ff;
+}
+.sciMiniBtn:hover:not(:disabled) {
+  background: #1d2846;
+}
+.sciMiniBtn:disabled {
+  opacity: 0.48;
+  cursor: not-allowed;
+}
+.sciPrimaryBtn {
+  background: #1f6b69;
+  border-color: #36a9a1;
+  color: #f3ffff;
+}
+.sciPrimaryBtn:hover {
+  background: #278480;
+}
+
+.sciSegBtns {
+  display: flex;
+  gap: 4px;
+  flex-wrap: wrap;
+}
+.sciSegBtns button {
+  border: 1px solid #252e4a;
+  background: #0d1220;
+  color: #98a3c6;
+  font-size: 11px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.sciSegBtns button.on {
+  background: #1e2d52;
+  border-color: #4b6bb3;
+  color: #f0f5ff;
+}
+
+.sciTwoCol {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+
+.sciPlotCard {
+  background: #0c101d;
+  border: 1px solid #1e253d;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.sciSvgPlot {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.sciLegendRow {
+  display: flex;
+  gap: 8px;
+  font-size: 10px;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.sciReadoutStrip {
+  display: flex;
+  gap: 14px;
+  flex-wrap: wrap;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #1d233a;
+  font-size: 11.5px;
+  color: #9da7c9;
+}
+.sciReadoutStrip code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #e6eeff;
+}
+
+/* Universal Scientific Inspector */
+.sciInspector {
+  border-left: 1px solid #222840;
+  background: #0d111e;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.sciInspectorHead {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 8px;
+  padding: 12px;
+  border-bottom: 1px solid #1d233a;
+}
+.sciInspectorHead h3 {
+  margin: 3px 0 0;
+  font-size: 12.5px;
+  font-weight: 600;
+  color: #eef2ff;
+  line-height: 1.3;
+}
+.sciRegimeTag {
+  display: inline-block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #69ebdd;
+  background: #102a30;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.sciTabStrip {
+  display: flex;
+  gap: 2px;
+  padding: 6px 8px;
+  border-bottom: 1px solid #1d233a;
+  background: #0a0e19;
+}
+.sciTabStrip button {
+  flex: 1;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  border: 0;
+  background: transparent;
+  color: #8f99ba;
+  font-size: 11px;
+  font-weight: 500;
+  padding: 5px 6px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.sciTabStrip button.on {
+  background: #1b2540;
+  color: #f0f5ff;
+}
+.sciBadgeOk {
+  color: #5ef5d8;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+}
+.sciBadgeBad {
+  color: #ff6b8a;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+}
+
+.sciInspectorBody {
+  flex: 1;
+  overflow-y: auto;
+  padding: 12px;
+  font-size: 11.5px;
+}
+.sciEqBox {
+  background: #090c15;
+  border: 1px solid #1e2640;
+  border-radius: 7px;
+  padding: 9px;
+}
+.sciEqFormula {
+  display: block;
+  margin-top: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #8bf7ea;
+  line-height: 1.45;
+  word-break: break-word;
+}
+.sciTinyHead {
+  font-size: 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7d87ab;
+  font-weight: 600;
+}
+.sciMuted {
+  color: #8a94b8;
+  font-size: 11px;
+  line-height: 1.4;
+}
+.sciAccent {
+  color: #69ebdd;
+}
+
+.sciTermList {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  margin-top: 6px;
+}
+.sciTermCard {
+  text-align: left;
+  width: 100%;
+  background: #111728;
+  border: 1px solid #222a44;
+  border-left: 3px solid #55f5de;
+  border-radius: 6px;
+  padding: 7px 9px;
+  cursor: pointer;
+  color: #e6ecff;
+}
+.sciTermCard.active {
+  background: #18233d;
+  border-color: #4c72b8;
+}
+.sciTermTop {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  margin-bottom: 3px;
+}
+.sciTermTop code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #9be8ff;
+}
+.sciTermTop strong {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #f3f7ff;
+}
+
+.sciAssumptions {
+  margin: 5px 0 0;
+  padding-left: 16px;
+  color: #8e98ba;
+  line-height: 1.45;
+  font-size: 11px;
+}
+
+.sciCheckList {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+.sciCheckRow {
+  background: #111626;
+  border: 1px solid #222a45;
+  border-radius: 7px;
+  padding: 7px 9px;
+}
+.sciCheckRow.bad {
+  border-color: #753046;
+}
+.sciCheckTitle {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-weight: 500;
+  color: #ebf0ff;
+}
+.sciCheckMeta {
+  display: flex;
+  justify-content: space-between;
+  gap: 6px;
+  margin-top: 4px;
+  font-size: 10.5px;
+  color: #8c96b8;
+  flex-wrap: wrap;
+}
+.sciCheckMeta code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #cfd8f8;
+}
+.good {
+  color: #5ef5d8;
+}
+.bad {
+  color: #ff6b8a;
+}
+
+.sciMatrixRow {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sciMatrixCanvas {
+  width: 100%;
+  max-width: 240px;
+  aspect-ratio: 1;
+  border-radius: 6px;
+  border: 1px solid #2a3354;
+  cursor: crosshair;
+  align-self: center;
+}
+.sciCellCard {
+  background: #0a0e19;
+  border: 1px solid #212a47;
+  border-radius: 6px;
+  padding: 7px 9px;
+  margin-top: 6px;
+}
+
+.sciKvGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 7px;
+}
+.sciKvGrid > div {
+  background: #111626;
+  border: 1px solid #212944;
+  border-radius: 6px;
+  padding: 6px 8px;
+}
+.sciKvGrid span {
+  display: block;
+  font-size: 9.5px;
+  color: #7e88ab;
+  text-transform: uppercase;
+}
+.sciKvGrid strong {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #e8eeff;
+}
+.sciCrossBox {
+  margin-top: 10px;
+  background: #11182b;
+  border: 1px solid #263357;
+  border-radius: 7px;
+  padding: 8px 10px;
+}
+
+/* Flagship Transistor Builder */
+.sciBuilderWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.sciStepper {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: 6px;
+}
+.sciStepBtn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 7px 9px;
+  border-radius: 7px;
+  border: 1px solid #212944;
+  background: #0f1423;
+  color: #939ec2;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+  text-align: left;
+}
+.sciStepBtn.active {
+  background: #192544;
+  border-color: #4b70bd;
+  color: #f3f7ff;
+}
+.sciStepBtn.done {
+  color: #6ce8dc;
+  border-color: #214e52;
+}
+.sciStepNum {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: #1e2742;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 10px;
+  flex-shrink: 0;
+}
+.sciStageBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  background: #101627;
+  border: 1px solid #232c4a;
+  border-radius: 9px;
+  padding: 10px 14px;
+  flex-wrap: wrap;
+}
+.sciGuidance {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #b7c1e3;
+  max-width: 68ch;
+  line-height: 1.45;
+}
+.sciCmosGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 12px;
+}
+.sciFullSpan {
+  grid-column: 1 / -1;
+}
+.sciBridgeBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid #1e2640;
+  font-size: 12px;
+  color: #b7c4e8;
+  flex-wrap: wrap;
+}
+.sciBridgeBar > span {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.sciBridgeBtns {
+  display: flex;
+  gap: 8px;
+}
+
+@media (max-width: 1120px) {
+  .sciWorkspace {
+    grid-template-columns: 1fr;
+  }
+  .sciInspector {
+    border-left: 0;
+    border-top: 1px solid #222840;
+    max-height: 360px;
+  }
+  .sciStepper {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sciTwoCol,
+  .sciCmosGrid,
+  .sciNegfGrid,
+  .sciThreeSliders {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Frontier Wave 1-3 Multiscale Laboratories & Bidirectional Full-Die Bridge ---- */
+
+.sciGlobalStrip {
+  background: #0b0f1c;
+  border-bottom: 1px solid #1e253e;
+  padding: 6px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  flex-shrink: 0;
+}
+
+.sciStripTop {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sciEnvControls {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sciEnvTag {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-size: 10.5px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: #8f9bc2;
+}
+
+.sciInlineSlider {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #aeb8d9;
+}
+.sciInlineSlider code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #6feade;
+}
+.sciInlineSlider input[type='range'] {
+  width: 78px;
+  accent-color: #55f5de;
+}
+
+.sciEnvStatus {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  padding: 2px 8px;
+  border-radius: 5px;
+  background: #10252a;
+  color: #62f2df;
+  border: 1px solid #1d4c53;
+}
+.sciEnvStatus.degraded {
+  background: #2b2110;
+  color: #ffc56b;
+  border-color: #664c20;
+}
+.sciEnvStatus.thermal-runaway,
+.sciEnvStatus.gate-tunneling-breakdown {
+  background: #331320;
+  color: #ff7c98;
+  border-color: #7c2640;
+}
+
+.sciMysteryToggleWrap {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.sciMysteryPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 4px 10px;
+  border-radius: 7px;
+  border: 1px solid #30456f;
+  background: #141e36;
+  color: #e6eeff;
+  font-size: 11.5px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.sciMysteryPill b {
+  color: #5ef5d8;
+  font-family: 'IBM Plex Mono', monospace;
+}
+
+.sciQuestNudge {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  font-size: 11.5px;
+  color: #b4bfe0;
+  background: #101627;
+  border: 1px solid #1d2642;
+  border-radius: 6px;
+  padding: 5px 10px;
+  flex-wrap: wrap;
+}
+.sciQuestNudge b {
+  color: #f0f5ff;
+}
+.sciQuestNudge code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  color: #6ce8dc;
+  background: #0a1420;
+  padding: 2px 6px;
+  border-radius: 4px;
+}
+
+.sciMysteryDrawer {
+  background: #0d1221;
+  border: 1px solid #242e4c;
+  border-radius: 8px;
+  padding: 10px;
+}
+.sciMysteryGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.sciMysteryCard {
+  text-align: left;
+  background: #11172a;
+  border: 1px solid #222b47;
+  border-radius: 7px;
+  padding: 8px 10px;
+  cursor: pointer;
+  color: #d6dff7;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.sciMysteryCard.here {
+  border-color: #496ec2;
+  background: #16213c;
+}
+.sciMysteryCard.done {
+  border-color: #21665e;
+  background: #0f2124;
+}
+.sciMysteryCardHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 4px;
+  font-size: 11.5px;
+}
+.sciMysteryCardHead strong {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  color: #eef3ff;
+}
+.sciMysteryCardHead em {
+  font-style: normal;
+  font-family: 'IBM Plex Mono', monospace;
+  color: #ffbe6b;
+}
+.sciMysteryCardHead code {
+  font-size: 9.5px;
+  color: #6feade;
+  font-family: 'IBM Plex Mono', monospace;
+}
+.sciMysteryCard p {
+  margin: 0;
+  font-size: 10.5px;
+  color: #9ba6c9;
+  line-height: 1.38;
+}
+.sciMysteryCard small {
+  font-size: 10px;
+  color: #7884a9;
+}
+.sciQuestFooter {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 8px;
+  padding-top: 8px;
+  border-top: 1px solid #1e2640;
+  font-size: 11.5px;
+  color: #c2cceb;
+}
+
+.sciSubBar {
+  padding: 8px 14px;
+  background: #0c101e;
+  border-bottom: 1px solid #1d243c;
+  flex-shrink: 0;
+}
+
+/* 2D Wave Sandbox */
+.sciSandboxGrid {
+  display: grid;
+  grid-template-columns: minmax(280px, 460px) minmax(0, 1fr);
+  gap: 14px;
+  align-items: start;
+}
+.sciSandboxCanvasWrap {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+.sciWave2dCanvas {
+  width: 100%;
+  aspect-ratio: 1;
+  border-radius: 9px;
+  border: 1px solid #283354;
+  background: #090d17;
+  display: block;
+}
+.sciBrushBar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  font-size: 11px;
+  color: #9ba5c8;
+}
+.sciBrushBar button {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 8px;
+  border-radius: 5px;
+  border: 1px solid #273252;
+  background: #11182c;
+  color: #c4cef0;
+  font-size: 11px;
+  cursor: pointer;
+}
+.sciBrushBar button.on {
+  background: #20315a;
+  border-color: #55f5de;
+  color: #ffffff;
+}
+
+.sciInsightBox {
+  background: #101b2d;
+  border: 1px solid #24405c;
+  border-left: 3px solid #55f5de;
+  border-radius: 6px;
+  padding: 8px 10px;
+  font-size: 11.5px;
+  color: #c4d4f2;
+  line-height: 1.45;
+}
+.sciInsightBox code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #6feade;
+}
+
+.sciWarnBox {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  background: #2b1420;
+  border: 1px solid #752a45;
+  border-radius: 7px;
+  padding: 8px 10px;
+  font-size: 11px;
+  color: #ffc2d2;
+  line-height: 1.4;
+}
+
+/* 3D Viewports (Brillouin Zone, Bloch Crystal, 216-Atom Donor, 3D FinFET) */
+.sciThreeCanvas {
+  width: 100%;
+  height: auto;
+  border-radius: 8px;
+  border: 1px solid #232d4b;
+  background: #090d17;
+  display: block;
+  cursor: grab;
+}
+.sciThreeCanvas:active {
+  cursor: grabbing;
+}
+
+/* Valence-Sea Exact Hole Identity Banner */
+.sciHoleProofBox {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: 10px;
+  padding: 10px 14px;
+  border-radius: 8px;
+  background: #0d1628;
+  border: 1px solid #253d63;
+  flex-wrap: wrap;
+}
+.sciHoleProofBox span {
+  display: block;
+  font-size: 10px;
+  text-transform: uppercase;
+  color: #8895bc;
+  letter-spacing: 0.04em;
+}
+.sciHoleProofBox code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12px;
+  color: #eef5ff;
+}
+.sciEquals {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 16px;
+  font-weight: 700;
+  color: #5ef5d8;
+}
+
+/* P-N Junction Causal Equation-to-Field Bar */
+.sciCausalBar {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+  font-size: 11px;
+  color: #9ba5c8;
+}
+.sciCausalBar button {
+  padding: 4px 9px;
+  border-radius: 6px;
+  border: 1px solid #26304e;
+  background: #0f1526;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10.5px;
+  cursor: pointer;
+}
+.sciCausalBar button.on {
+  background: #1a2540;
+}
+
+/* Live Full-Die Microscope Banner inside TCAD Lab */
+.sciMicroscopeBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 14px;
+  border-radius: 9px;
+  background: linear-gradient(90deg, #102533, #171f3b);
+  border: 1px solid #359e9d;
+  flex-wrap: wrap;
+}
+.sciMicroscopeBanner strong {
+  display: block;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 12.5px;
+  color: #f0f9ff;
+  margin-top: 2px;
+}
+
+/* Paintable TCAD Brush Palette & Multimeter Probe */
+.sciBrushPalette {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+  padding: 6px 8px;
+  border-radius: 7px;
+  background: #0b0f1c;
+  border: 1px solid #1f2742;
+}
+.sciBrushPalette button {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  padding: 3px 8px;
+  border-radius: 5px;
+  border: 1px solid #252e4a;
+  background: #12182b;
+  color: #ccd6f5;
+  font-size: 11px;
+  cursor: pointer;
+}
+.sciBrushPalette button.on {
+  border-color: #55f5de;
+  background: #1c2c4d;
+  color: #ffffff;
+}
+.sciBrushPalette i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 2px;
+}
+
+.sciProbeCard {
+  background: #0a0f1c;
+  border: 1px solid #233252;
+  border-radius: 8px;
+  padding: 8px 10px;
+}
+.sciProbeGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 6px;
+}
+.sciProbeGrid > div {
+  background: #101628;
+  border: 1px solid #1e2742;
+  border-radius: 5px;
+  padding: 4px 7px;
+}
+.sciProbeGrid span {
+  display: block;
+  font-size: 9.5px;
+  color: #828eb5;
+}
+.sciProbeGrid strong {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 11px;
+  color: #eef4ff;
+}
+
+/* 3D FinFET / GAA Scaling Comparison */
+.sciFinfetLayout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.35fr) minmax(220px, 0.85fr);
+  gap: 12px;
+  align-items: stretch;
+}
+.sciCrossCanvas {
+  width: 220px;
+  height: 220px;
+  border-radius: 8px;
+  border: 1px solid #253050;
+  margin: 4px auto;
+  display: block;
+}
+.sciArchTable {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin-top: 10px;
+}
+.sciArchCard {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 5px;
+  text-align: left;
+  background: #0d1222;
+  border: 1px solid #222b48;
+  border-radius: 8px;
+  padding: 9px 11px;
+  cursor: pointer;
+  color: #d6dff7;
+}
+.sciArchCard.on {
+  border-color: #55f5de;
+  background: #14223b;
+}
+.sciArchHead {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 5px;
+  font-size: 11.5px;
+}
+.sciArchHead code {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: #6ce8dc;
+}
+.sciArchMetrics {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  font-size: 11px;
+  color: #9ba6c9;
+}
+.sciArchMetrics b {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #edf2ff;
+}
+
+/* Full-Die Panel Silicon Physics Coupling Card */
+.diePhysCard {
+  background: rgba(13, 18, 34, 0.72);
+  border: 1px solid rgba(110, 140, 210, 0.22);
+  border-radius: 9px;
+  padding: 8px;
+  margin-top: 4px;
+}
+.diePhysRow {
+  display: flex;
+  justify-content: space-between;
+  font-size: 11px;
+  color: #a6b2d6;
+  margin-top: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+}
+.diePhysWarn {
+  margin-top: 5px;
+  padding: 5px 7px;
+  border-radius: 5px;
+  background: rgba(255, 92, 138, 0.14);
+  border: 1px solid rgba(255, 92, 138, 0.35);
+  color: #ffb4c8;
+  font-size: 10.5px;
+  line-height: 1.35;
+}
+
+@media (max-width: 1120px) {
+  .sciMysteryGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .sciSandboxGrid,
+  .sciFinfetLayout,
+  .sciArchTable {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* ---- Linear 12-Step Topological Semiconductor Physics Course ---- */
+
+.sciTopLeft {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.sciModeSwitch {
+  display: inline-flex;
+  background: #090c15;
+  border: 1px solid #2b385c;
+  border-radius: 8px;
+  padding: 2px;
+  gap: 2px;
+}
+.sciModeSwitch button {
+  border: 0;
+  background: transparent;
+  color: #9ba7cc;
+  font-size: 11.5px;
+  font-weight: 600;
+  padding: 5px 11px;
+  border-radius: 6px;
+  cursor: pointer;
+}
+.sciModeSwitch button.on {
+  background: #1d6363;
+  color: #f4ffff;
+}
+
+.sciPathShell {
+  flex: 1;
+  min-height: 0;
+  display: grid;
+  grid-template-columns: 242px minmax(0, 1fr);
+  overflow: hidden;
+}
+.sciPathShell.withMath {
+  grid-template-columns: 242px minmax(0, 1fr) 355px;
+}
+
+.sciPathRail {
+  background: #0c101c;
+  border-right: 1px solid #202740;
+  display: flex;
+  flex-direction: column;
+  min-height: 0;
+  overflow: hidden;
+}
+.sciRailHead {
+  padding: 12px 13px 10px;
+  border-bottom: 1px solid #1d243b;
+}
+.sciRailHead strong {
+  display: block;
+  font-size: 12.5px;
+  color: #edf2ff;
+}
+.sciRailHead span {
+  display: block;
+  font-size: 10.5px;
+  color: #7d89ae;
+  font-family: 'IBM Plex Mono', monospace;
+  margin-top: 2px;
+}
+.sciRailHead progress {
+  width: 100%;
+  height: 5px;
+  margin-top: 7px;
+  accent-color: #55f5de;
+}
+
+.sciRailList {
+  flex: 1;
+  overflow-y: auto;
+  padding: 10px 8px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.sciRailGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+}
+.sciRailGroupTitle {
+  font-size: 9.5px;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #6d7aa1;
+  font-weight: 700;
+  padding: 0 7px 3px;
+}
+.sciRailItem {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  width: 100%;
+  text-align: left;
+  padding: 6px 8px;
+  border-radius: 7px;
+  border: 1px solid transparent;
+  background: transparent;
+  color: #9ba6ca;
+  font-size: 12px;
+  cursor: pointer;
+}
+.sciRailItem:hover {
+  background: #141b2e;
+  color: #e9f0ff;
+}
+.sciRailItem.active {
+  background: #172440;
+  border-color: #3f63a8;
+  color: #ffffff;
+  font-weight: 600;
+}
+.sciRailItem.done .sciRailNum {
+  background: #123e3a;
+  color: #5ef5d8;
+}
+.sciRailNum {
+  width: 22px;
+  height: 22px;
+  border-radius: 6px;
+  background: #161d32;
+  color: #8f9bc2;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+.sciRailItem.active .sciRailNum {
+  background: #227270;
+  color: #f4ffff;
+}
+.sciRailLabel {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+.sciPathMain {
+  overflow-y: auto;
+  padding: 10px 16px 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.sciConceptHeader {
+  background: #101525;
+  border: 1px solid #222b47;
+  border-radius: 10px;
+  padding: 10px 14px;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+.sciConceptTopRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.sciPrereqTrail {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+.sciStepBadge {
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  background: #123339;
+  color: #64f0e0;
+  padding: 3px 8px;
+  border-radius: 5px;
+}
+.sciPrereqPill {
+  font-size: 11px;
+  color: #8f9bc2;
+}
+.sciInlineLink {
+  border: 0;
+  background: transparent;
+  color: #88c4ff;
+  font-size: 11px;
+  padding: 0;
+  cursor: pointer;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+
+.sciConceptTitle {
+  margin: 0;
+  font-size: 17px;
+  font-weight: 700;
+  color: #f2f6ff;
+  letter-spacing: -0.01em;
+}
+.sciConceptHook {
+  margin: 0;
+  font-size: 12.5px;
+  font-weight: 500;
+  color: #9debe2;
+  line-height: 1.38;
+}
+.sciConceptStory {
+  margin: 0;
+  font-size: 11.5px;
+  color: #b7c2e2;
+  line-height: 1.44;
+  max-width: 112ch;
+}
+
+.sciGraphGuide {
+  background: #0b101e;
+  border: 1px solid #233054;
+  border-radius: 8px;
+  padding: 7px 10px;
+  margin-top: 1px;
+}
+.sciGraphGuideHead {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 11px;
+  color: #dce7ff;
+  margin-bottom: 5px;
+}
+.sciGraphGuideGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 8px;
+}
+.sciGraphGuideGrid > div > span {
+  display: block;
+  font-size: 9px;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: #7786b0;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+.sciGraphGuideGrid > div > p {
+  margin: 0;
+  font-size: 10.8px;
+  color: #c7d2f0;
+  line-height: 1.34;
+}
+.sciGuideColors {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+.sciGuideColors > div {
+  display: flex;
+  align-items: flex-start;
+  gap: 5px;
+  font-size: 10.5px;
+  color: #c7d2f0;
+  line-height: 1.3;
+}
+.sciGuideColors i {
+  width: 8px;
+  height: 8px;
+  border-radius: 2px;
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.sciTryBanner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  padding: 7px 10px;
+  border-radius: 7px;
+  background: #111c33;
+  border: 1px solid #2b4475;
+  flex-wrap: wrap;
+}
+.sciTryBanner.done {
+  background: #0f2428;
+  border-color: #256e6a;
+}
+.sciTryText {
+  display: flex;
+  align-items: flex-start;
+  gap: 7px;
+  font-size: 11.5px;
+  color: #dce6ff;
+  flex: 1;
+  min-width: 240px;
+  line-height: 1.36;
+}
+.sciTryText strong {
+  color: #ffffff;
+}
+
+.sciPathStage {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* Progressive Graph Build-Up Bar (Steps 01 & 02) */
+.sciBuildLayersBar {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-bottom: 6px;
+  flex-wrap: wrap;
+}
+.sciPathStage .sciTdseCanvas {
+  max-height: 255px;
+  object-fit: contain;
+}
+.sciPathStage .sciSandboxGrid {
+  grid-template-columns: minmax(260px, 385px) minmax(0, 1fr);
+}
+.sciLayerPill {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  padding: 4px 10px;
+  border-radius: 999px;
+  border: 1px solid #2a3558;
+  background: #0d1323;
+  color: #9ba7cc;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+.sciLayerPill.on {
+  background: #173444;
+  border-color: #4ad8cc;
+  color: #efffff;
+}
+
+/* WaveSandbox2D Detector Screen I(y) & Plain-English Phase Legend */
+.sciWaveStageRow {
+  display: flex;
+  align-items: stretch;
+  gap: 6px;
+  width: 100%;
+}
+.sciWaveStageRow .sciWave2dCanvas {
+  flex: 1 1 0;
+  min-width: 0;
+}
+.sciDetectorStrip {
+  width: 74px;
+  flex-shrink: 0;
+  display: flex;
+  flex-direction: column;
+  background: #090d17;
+  border: 1px solid #283354;
+  border-radius: 8px;
+  overflow: hidden;
+}
+.sciDetectorHead {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 3px 6px;
+  border-bottom: 1px solid #1d253d;
+  background: #0d1221;
+  font-size: 9px;
+  color: #8f9bc2;
+}
+.sciDetectorHead code {
+  font-family: 'IBM Plex Mono', monospace;
+  color: #5ef5d8;
+  font-size: 9px;
+}
+.sciDetectorSvg {
+  flex: 1;
+  width: 100%;
+  min-height: 0;
+  display: block;
+}
+.sciPhaseLegend {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+  font-size: 10.5px;
+  color: #9ba5c8;
+  padding: 4px 8px;
+  border-radius: 6px;
+  background: #0b0f1c;
+  border: 1px solid #1e2640;
+}
+.sciPhaseChip {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  color: #dbe4ff;
+}
+.sciPhaseChip i {
+  display: inline-block;
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+}
+
+/* Shared-Scale 3D Architecture Comparison Thumbnail inside sciArchCard */
+.sciArchBody {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.sciCrossCanvasMini {
+  width: 80px;
+  height: 80px;
+  flex-shrink: 0;
+  border-radius: 6px;
+  border: 1px solid #263255;
+  background: #090d17;
+  display: block;
+}
+
+@media (max-width: 1120px) {
+  .sciPathShell,
+  .sciPathShell.withMath {
+    grid-template-columns: 1fr;
+  }
+  .sciPathRail {
+    border-right: 0;
+    border-bottom: 1px solid #202740;
+    max-height: 185px;
+  }
+  .sciGraphGuideGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}

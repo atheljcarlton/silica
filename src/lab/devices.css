@@ -1,0 +1,20 @@
+.device3d{position:relative;grid-column:1/-1;display:flex;flex-direction:column;min-width:0;height:clamp(300px,42vh,550px);overflow:hidden;border:1px solid var(--line,#303243);border-radius:16px;background:radial-gradient(ellipse at 50% 55%,#20253a,#11121c 74%)}
+.device3d canvas{flex:1;min-height:0;width:100%;cursor:grab;touch-action:none}
+.device3d canvas:active{cursor:grabbing}
+.deviceTools,.deviceProbe{display:flex;align-items:center;flex-wrap:wrap;gap:5px;padding:10px 14px;font-size:12px;color:#b9bdd7}
+.deviceTools button,.twoDControls button,.dieEdit button,.dieEdit select{color:#b9bdd7;background:#1b1e2d;border:1px solid #33374a;border-radius:8px;font-size:12px;padding:6px 9px;cursor:pointer}
+.deviceTools button.on,.twoDControls .on,.dieEdit .on{background:#263d42;border-color:#428984;color:#6ff4d3}
+.deviceProbe{justify-content:space-between;gap:12px;color:#a7abc6}
+.deviceProbe input{flex:1;accent-color:#75ddce}
+.deviceProbe code{font-size:11px;color:#cfd4ee}
+.twoDLab{display:grid;grid-template-columns:minmax(0,1fr) 248px;min-height:0;flex:1;gap:12px;margin:12px}
+.twoDLab .device3d{grid-column:auto;height:auto}
+.twoDControls,.dieEdit{display:flex;gap:9px;flex-direction:column;padding:14px;overflow:auto;font-size:12px;color:#c6c9e1;line-height:1.55}
+.twoDControls label{display:grid;grid-template-columns:1fr auto}
+.twoDControls input{grid-column:1/-1;width:100%;accent-color:#a78bfa}
+.twoDControls output{display:block;font:500 19px 'IBM Plex Mono';color:#68e9cf}
+.twoDControls button:disabled{opacity:.45;cursor:default}
+.dieEdit{padding:0 0 8px;overflow:visible}
+.dieEdit>div{display:flex;flex-wrap:wrap;align-items:center;gap:5px}
+.dieEdit select{min-width:0;max-width:100%}
+@media(max-width:850px){.twoDLab{grid-template-columns:100%;overflow:auto;grid-template-rows:350px auto}.twoDControls{overflow:visible}}

@@ -1,0 +1,64 @@
+.bdDive{--bd-line:#303246;--bd-muted:#afb6cb;color:#eff1fa;background:#0b0e18;font:14px/1.5 'Inter Variable',system-ui,sans-serif;width:100%;min-width:0;container-type:inline-size}
+.bdDive *{box-sizing:border-box}
+.bdDive .bdTop,.bdDive .bdTop>div,.bdDive .bdLine,.bdDive .bdRead,.bdDive .bdLevelTools,.bdDive .bdRange span,.bdDive .bdNumbers,.bdDive .bdKnobs{display:flex;align-items:center;gap:10px}
+.bdDive .bdTop{padding:10px 17px;border-bottom:1px solid var(--bd-line);background:#161825}
+.bdDive .bdTop>div{flex:1;gap:3px;flex-wrap:wrap}
+.bdDive .bdTop>span,.bdDive .bdLevelTools span{font-size:12px;color:var(--bd-muted)}
+.bdDive button,.bdDive select{font:500 13px/1.3 'Inter Variable',system-ui,sans-serif;color:#d1d6e7;padding:7px 11px;border:1px solid #35384d;border-radius:7px;background:#171b2a;cursor:pointer;min-width:0;display:inline-flex;align-items:center;gap:7px}
+.bdDive select{max-width:100%;display:inline-block}
+.bdDive .bdTop button{background:none;border-color:transparent}
+.bdDive .bdTop button span{font:12px var(--mono);opacity:.72}
+.bdDive button:not(:disabled):hover,.bdDive select:hover{background:#292742;color:white}
+.bdDive button[aria-pressed=true]{background:#31284d;border-color:#6e599f;color:#dccdff}
+.bdDive button:focus-visible,.bdDive select:focus-visible,.bdDive input:focus-visible{outline:2px solid #ba9fff;outline-offset:3px}
+.bdDive button svg,.bdDive .bdFinding svg{width:16px;height:16px;stroke-width:1.8}
+.bdDive .bdLayout{display:grid;grid-template-columns:minmax(0,1fr) clamp(282px,29%,380px)}
+.bdDive .bdInstrument,.bdDive .bdMentor,.bdDive .bdSites,.bdDive .bdLevels{min-width:0;display:flex;flex-direction:column}
+.bdDive .bdSites,.bdDive .bdLevels{padding:12px 17px;flex:1}
+.bdDive .bdSites{border-bottom:1px solid #25283b;background:#0e1320;flex:.72}
+.bdDive .bdWave,.bdDive .bdChart{display:block;width:100%;height:auto;stroke-width:1;margin:auto;overflow:visible;touch-action:pan-y}
+.bdDive .bdWave{max-height:clamp(130px,17vh,211px)}
+.bdDive .bdChart{max-height:clamp(218px,32vh,416px)}
+.bdDive text{font:14px var(--mono,'IBM Plex Mono',monospace);letter-spacing:-.02em}
+.bdDive .bdLine,.bdDive .bdRead,.bdDive .bdLevelTools{flex-wrap:wrap;justify-content:space-between;color:var(--bd-muted);font-size:13px;line-height:1.5}
+.bdDive .bdRead{gap:4px 12px;justify-content:center;font-size:12px}
+.bdDive .bdRead select{font-size:12px;padding:3px 5px;color:#ffd292}
+.bdDive .bdLevelTools{justify-content:center;gap:6px;margin-top:7px}
+.bdDive .bdLevelTools button,.bdDive .bdLevelTools select{padding:6px 8px;font-size:12px}
+.bdDive strong{font-weight:540;color:#f1eefb}
+.bdDive b,.bdDive .bdRange output{font:500 13px var(--mono);color:#78e8d8}
+.bdDive .bdLine b{margin-left:8px}
+.bdDive .bdMentor{padding:clamp(16px,1.9cqw,29px);border-left:1px solid var(--bd-line);background:#181a28;gap:17px}
+.bdDive .bdQuestion h3{font-weight:580;font-size:clamp(17px,1.7cqw,22px);line-height:1.27;letter-spacing:-.03em;margin:0 0 9px}
+.bdDive .bdMentor p,.bdDive .bdProof p{color:#bec4d9;font-size:13px;line-height:1.55;margin:0}
+.bdDive .bdKnobs,.bdDive .bdNumbers{flex-direction:column;align-items:stretch;gap:7px}
+.bdDive .bdRange span{font-size:13px;justify-content:space-between}
+.bdDive .bdRange input{width:100%;display:block;padding:0;cursor:pointer;accent-color:#bba2ff;margin:6px 0}
+.bdDive .bdNumbers{border-top:1px solid var(--bd-line);padding-top:13px;font-size:12px;color:var(--bd-muted)}
+.bdDive .bdNumbers b{font-size:12px}
+.bdDive .bdFinding{border-left:2px solid #9384d9;padding-left:12px}
+.bdDive .bdFinding svg{margin-right:4px;color:#6de8d1;vertical-align:text-bottom}
+.bdDive button.bdNext{background:#bda4ff;color:#171027;justify-content:space-between;font-weight:600;margin-top:auto;padding:10px 14px}
+.bdDive button.bdNext:hover:not(:disabled){color:#191631;background:#d1bfff}
+.bdDive .bdProof{border-top:1px solid var(--bd-line);padding:0 18px;background:#111421}
+.bdDive .bdProof summary{cursor:pointer;font-size:13px;color:#cfbcff;padding:13px 0}
+.bdDive .bdProof>div{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;padding-bottom:22px}
+.bdDive .bdProof h4{font-weight:550;margin:6px 0}
+.bdDive .bdProof code{display:block;color:#7ee7d5;font:12px/1.6 var(--mono);margin:10px 0;white-space:normal}
+@container (max-width:900px){
+  .bdDive .bdTop>span{display:none}
+  .bdDive .bdLayout{grid-template-columns:minmax(0,1fr)}
+  .bdDive .bdMentor{border-top:1px solid var(--bd-line);border-left:none;display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:13px}
+  .bdDive .bdMentor .bdKnobs{grid-row:1/3;grid-column:2}
+  .bdDive .bdProof>div{grid-template-columns:1fr}
+}
+@container (max-width:550px){
+  .bdDive .bdTop,.bdDive .bdSites,.bdDive .bdLevels{padding:10px}
+  .bdDive .bdTop button{padding:5px 7px;font-size:12px}
+  .bdDive .bdTop button span{display:none}
+  .bdDive .bdMentor{display:flex;align-items:stretch}
+  .bdDive .bdLine,.bdDive .bdRead,.bdDive .bdLevelTools{font-size:11px;gap:5px}
+  .bdDive .bdLine b{font-size:11px}
+  .bdDive text{font-size:19px}
+  .bdDive .bdWave{margin:7px 0}
+}

@@ -1,0 +1,14 @@
+{
+  "sourceSha256": "f25cdfde016f88dbccb71069b0ae385e679e3eb703d8f93acd8e41aa9373ad0d",
+  "sha256": "578dfa19bdba1292d645b950f65b6d0a43a73341920478fbe42492904890c3e9",
+  "checks": {
+    "integralError": 4.121147867408581e-13,
+    "gramError": 1.4542254067606564e-09,
+    "hostError": 4.3929658133379235e-08
+  },
+  "mesh": 36,
+  "units": "\u00c5^(-3/2)",
+  "channels": 16,
+  "basis": "gth-szv",
+  "gammaReal": true
+}

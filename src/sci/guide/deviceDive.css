@@ -1,0 +1,70 @@
+.ddLab{--ddLine:#2b3145;--ddMuted:#a8b0c6;--ddAccent:#baa6ff;color:#edf0fc;font-size:14px;line-height:1.54;max-width:1540px;margin:0 auto;background:#0e111d;color-scheme:dark}
+.ddLab *{box-sizing:border-box}
+.ddLab button,.ddLab summary{font:500 13px/1.3 'Inter Variable',system-ui,sans-serif;color:#c6cce0;padding:9px 12px;border-radius:7px;cursor:pointer}
+.ddLab button{display:inline-flex;align-items:center;justify-content:center;gap:7px;border:1px solid #393e54;background:#1c2030;white-space:normal}
+.ddLab button:hover:not(:disabled){color:white;background:#30294c}
+.ddLab :focus-visible{outline:2px solid var(--ddAccent);outline-offset:3px}
+.ddLab svg.lucide{width:15px;height:15px;stroke-width:1.8}
+.ddLab .ddNav,.ddLab .ddTab,.ddLab .ddLegend,.ddLab .ddMapLegend,.ddLab .ddNode,.ddLab .ddPlayback,.ddLab .ddSlider span,.ddLab .ddTab span,.ddLab .ddPresets{display:flex;gap:10px;align-items:center;justify-content:space-between;flex-wrap:wrap}
+.ddLab .ddNav{padding:10px 18px;border-bottom:1px solid var(--ddLine)}
+.ddLab .ddNav>span{margin-left:auto}
+.ddLab .ddNav>span,.ddLab .ddTab span,.ddLab small,.ddLab .ddMapLegend,.ddLab .ddTrace{color:var(--ddMuted);font-size:12px}
+.ddLab .ddTrace{margin:4px 0;color:var(--ddAccent)}
+.ddLab .ddToggle{display:flex;gap:3px;flex-wrap:wrap}
+.ddLab .ddToggle button{background:transparent;border:1px solid transparent}
+.ddLab .ddToggle button[aria-pressed=true]{color:#dfd1ff;background:#30284a;border:1px solid #504175}
+.ddLab .ddLayout{display:grid;grid-template-columns:minmax(0,1fr) clamp(270px,26%,350px);align-items:stretch}
+.ddLab .ddMain{min-width:0;padding:12px clamp(10px,2vw,36px) 20px;background:#0c1019}
+.ddLab .ddWait{display:grid;min-height:350px;place-items:center;color:var(--ddMuted)}
+.ddLab .ddSide{padding:24px;border-left:1px solid var(--ddLine);background:#151826;min-width:0}
+.ddLab .ddSide h3{margin:0 0 10px;line-height:1.28;font-weight:560;font-size:clamp(18px,1.45vw,23px);letter-spacing:-.03em}
+.ddLab .ddSide p{font-size:14px;line-height:1.6;margin:0 0 18px;color:#b7bfd6}
+.ddLab .ddSide details{margin-top:14px;border-top:1px solid var(--ddLine)}
+.ddLab .ddSide summary{padding:14px 0;color:#cdbaff}
+.ddLab .ddSide details p{font-size:13px}
+.ddLab .ddSlider{display:block;width:100%;font-weight:500;font-size:13px}
+.ddLab .ddSlider span{gap:4px}
+.ddLab .ddSlider output,.ddLab .ddEquation strong,.ddLab .ddLegend strong,.ddLab .ddNode strong{font:500 13px/1.45 var(--mono,monospace)}
+.ddLab .ddSlider output{color:#e0d4ff}
+.ddLab .ddSlider input{appearance:auto;border:none;display:block;accent-color:var(--ddAccent);width:100%;height:16px;cursor:pointer;margin:7px 0}
+.ddLab .ddSide .ddSlider{margin-top:20px}
+.ddLab .ddSide .ddPresets{gap:4px}
+.ddLab .ddPresets button{padding:6px 7px;font-size:12px;flex:1}
+.ddLab .ddCheck{display:flex;align-items:center;gap:7px;font-size:13px;color:#c3c8dd;margin-top:18px}
+.ddLab .ddCheck input{margin:0;accent-color:var(--ddAccent)}
+.ddLab .ddPin{border-top:1px solid var(--ddLine);margin-top:20px;padding-top:18px}
+.ddLab .ddPin button{width:100%;color:#d9caff;background:#28253e;border:1px solid #5c517d}
+.ddLab .ddPin small{display:block;margin-top:7px}
+.ddLab .ddContact{position:relative;display:flex;margin:10px 2.7% 8px 9.46%;text-align:center}
+.ddLab .ddContact span{flex:1;padding:6px;font-size:12px;background:#3e2234;color:#ffc6d3;border-radius:4px 0 0 4px}
+.ddLab .ddContact span+span{background:#123733;color:#8ef2df;border-radius:0 4px 4px 0}
+.ddLab .ddContact i{position:absolute;bottom:-4px;transform:translateX(-50%) rotate(45deg);width:8px;height:8px;border-radius:1px;background:#f4eaff}
+.ddLab .ddPlot{margin:9px 0}
+.ddLab .ddLegend{font-size:12px;color:var(--ddMuted);line-height:1.35;gap:5px 16px;justify-content:flex-start}
+.ddLab .ddLegend span{margin-right:auto}
+.ddLab .ddLegend strong{white-space:nowrap;font-size:12px}
+.ddLab .ddLegend b{font-weight:500}
+.ddLab .ddFigure{display:block;width:100%;height:clamp(113px,15.4vh,178px);touch-action:none;cursor:crosshair;overflow:visible;stroke-width:1}
+.ddLab .ddFigure text{font:13px var(--mono,monospace);fill:#aeb3ce}
+.ddLab .ddMain>.ddSlider{padding:0 2.7% 0 9.46%}
+.ddLab .ddEquation{margin:12px 0 0;padding:12px 0 0;border-top:1px solid var(--ddLine);font-size:13px;color:#aeb5ca}
+.ddLab .ddEquation strong{display:block;color:#e7deff;font-size:15px;margin:3px 0;overflow-wrap:anywhere}
+.ddLab .ddEquation p{font-size:13px;line-height:1.45;margin:4px 0 0;color:var(--ddMuted)}
+.ddLab .ddMap{margin:10px 0 5px}
+.ddLab .ddMetal{display:grid;grid-template-columns:20.45% 59.1% 20.45%;align-items:end}
+.ddLab .ddMetal span{background:#37435a;color:#eef4ff;text-align:center;font-size:12px;font-weight:550;padding:2px 0}
+.ddLab .ddMetal span:empty{background:none}
+.ddLab .ddMetal span:nth-child(2){background:#6851a0;border-bottom:5px solid #bab1de}
+.ddLab .ddSlice{position:relative;height:clamp(130px,21vh,215px)}
+.ddLab .ddSlice canvas{display:block;width:100%;height:100%;touch-action:none;image-rendering:pixelated;cursor:crosshair}
+.ddLab .ddSlice i,.ddLab .ddSlice b,.ddLab .ddSlice small{display:block;position:absolute;pointer-events:none}
+.ddLab .ddVertical{top:0;bottom:0;border-left:1px dashed white}
+.ddLab .ddHorizontal{left:0;right:0;border-top:1px dashed white}
+.ddLab .ddSlice b{width:13px;height:13px;border-radius:50%;border:2px solid white;box-shadow:0 0 0 1px #080e17;transform:translate(-50%,-50%)}
+.ddLab .ddSlice small{left:4px;bottom:4px;color:white;text-shadow:0 1px 2px black}
+.ddLab .ddMapLegend button{font-size:12px;padding:4px 0;border:none;background:transparent;color:#c1aff9}
+.ddLab .ddNode{margin:12px 0;font-size:13px;color:#c3c8df}
+.ddLab .ddNode strong{font-size:16px;color:var(--ddAccent)}
+.ddLab .ddPlayback .ddSlider{flex:1;min-width:160px}
+@media(max-width:920px){.ddLab .ddLayout{grid-template-columns:1fr}.ddLab .ddSide{border-left:0;border-top:1px solid var(--ddLine);padding:14px}.ddLab .ddFigure{height:auto;aspect-ratio:740/150}.ddLab .ddLegend{gap:5px 9px}.ddLab .ddMain{padding:10px 12px}}
+@media(max-width:600px){.ddLab .ddContact span,.ddLab .ddLegend,.ddLab .ddLegend strong,.ddLab .ddNode{font-size:11px}.ddLab .ddToggle button{font-size:12px;padding:6px}.ddLab .ddLegend span{width:100%}.ddLab .ddFigure text{font-size:17px}.ddLab .ddFigure{height:106px}.ddLab .ddSide p{font-size:13px}.ddLab .ddEquation strong{font-size:13px}.ddLab .ddTab span{display:none}.ddLab .ddNav{padding:10px}}
